@@ -1,0 +1,243 @@
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Favorite Person</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #080808;
+    color: white;
+    font-family: Tahoma, sans-serif;
+    text-align: center;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 45px 20px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.active {
+    display: flex;
+}
+
+.card {
+    width: 100%;
+    max-width: 520px;
+    background: #171717;
+    border: 1px solid #850020;
+    border-radius: 20px;
+    padding: 35px 22px;
+    box-shadow: 0 0 25px #35000d;
+}
+
+.heart {
+    font-size: 55px;
+    color: #ff1744;
+}
+
+h1 {
+    color: #ff1744;
+    direction: ltr;
+    font-size: 27px;
+}
+
+h2 {
+    color: #ff4569;
+}
+
+p {
+    line-height: 2.2;
+    color: #eeeeee;
+}
+
+button {
+    background: #a00025;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 22px;
+    font-family: Tahoma;
+    font-size: 15px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e00040;
+}
+
+.envelope {
+    font-size: 90px;
+    cursor: pointer;
+    margin: 20px;
+}
+
+.note {
+    background: #222;
+    border-right: 3px solid #ff1744;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+    line-height: 2.2;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #850020;
+    cursor: pointer;
+}
+
+.memory {
+    background: #242424;
+    padding: 20px;
+    margin: 12px 0;
+    border-radius: 12px;
+}
+
+.small {
+    color: #999;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<section id="home" class="page active">
+    <div class="card">
+        <div class="heart">♥</div>
+        <h1>To My Favorite Person</h1>
+        <p>یه چیز خاص برات آماده کردم...</p>
+        <p>فقط کافیه واردش بشی.</p>
+        <button onclick="showPage('letter')">شروع هدیه ❤️</button>
+    </div>
+</section>
+
+<section id="letter" class="page">
+    <div class="card">
+        <h2>یه نامه برای تو...</h2>
+        <p>این پاکت کوچولو موچولو یه حرف‌هایی توی خودش داره.</p>
+        <div class="envelope" onclick="showPage('notes')">💌</div>
+        <p>برای کنجکاوی روی اون پاکته که قلب داره بزن جوجوم.</p>
+        <button onclick="showPage('home')">بازگشت</button>
+    </div>
+</section>
+
+<section id="notes" class="page">
+    <div class="card">
+        <h2>چند تا نامه برای تو ❤️</h2>
+
+        <div class="note">
+            <h3>وقتی خسته‌ای...</h3>
+            <p>
+            یادت باشه لازم نیست همیشه قوی باشی.
+            گاهی استراحت کردن هم بخشی از ادامه دادنه.
+            امیدوارم همیشه دلیل کوچیکی(من) برای لبخند زدن داشته باشی.
+            </p>
+        </div>
+
+        <div class="note">
+            <h3>وقتی دلتنگ شدی...</h3>
+            <p>
+            شاید همیشه نتونیم کنار هم باشیم،
+            اما بعضی آدم‌ها حتی از دور هم می‌تونن
+            یه گوشه‌ی قشنگ از روز آدم باشن.
+            </p>
+        </div>
+
+        <div class="note">
+            <h3>وقتی به لبخند نیاز داشتی...</h3>
+            <p>
+            اینو بدون که یه نفر هست که امیدوارِ
+            امروزت قشنگ‌تر از دیروزت باشه.
+            پس یه لبخند بزن تا منم بخندم نفسممم! ❤️
+            </p>
+        </div>
+
+        <button onclick="showPage('memories')">بریم سراغ خاطره‌ها ←</button>
+    </div>
+</section>
+
+<section id="memories" class="page">
+    <div class="card">
+        <h2>گوشه‌ای از خاطره‌های ما</h2>
+        <p>بعضی لحظه‌ها ارزش نگه داشتن دارن...</p>
+
+<div class="gallery">
+    <img src="images/photo1.jpg" alt="عکس اول">
+    <img src="images/photo2.jpg" alt="عکس دوم">
+    <img src="images/photo3.jpg" alt="عکس سوم">
+    <img src="images/photo4.jpg" alt="عکس چهارم">
+    <img src="images/photo5.jpg" alt="عکس پنجم">
+    <img src="images/photo6.jpg" alt="عکس ششم">
+    <img src="images/photo7.jpg" alt="عکس هفتم">
+    <img src="images/photo8.jpg" alt="عکس هشتم">
+    <img src="images/photo9.jpg" alt="عکس نهم">
+    <img src="images/photo10.jpg" alt="عکس دهم">
+</div>
+
+        <p class="small">
+        بعداً می‌تونیم عکس‌های واقعی رو جای این قسمت‌ها بذاریم.
+        </p>
+
+        <button onclick="showPage('final')">یه چیز دیگه مونده...</button>
+    </div>
+</section>
+
+<section id="final" class="page">
+    <div class="card">
+        <div class="heart">♥</div>
+        <h2>و در آخر...</h2>
+
+        <p>
+        عشقم، این هدیه شاید خیلی ساده باشه،
+        اما با فکر کردن به تو ساخته شده.
+        </p>
+
+        <p>
+        امیدوارم روزهات پر از اتفاق‌های خوب،
+        آرامش و لبخندهای واقعی باشه.
+        </p>
+
+        <h2>روز پسر مبارک ❤️</h2>
+
+        <p>از طرف کسی که عاشقته(آرمیتات)...</p>
+
+        <button onclick="showPage('home')">از اول ببین</button>
+    </div>
+</section>
+
+<script>
+function showPage(pageId) {
+    document.querySelectorAll('.page').forEach(function(page) {
+        page.classList.remove('active');
+    });
+
+    document.getElementById(pageId).classList.add('active');
+    window.scrollTo(0, 0);
+}
+</script>
+
+</body>
+</html>
